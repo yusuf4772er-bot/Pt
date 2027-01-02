@@ -1,0 +1,2 @@
+KOD :
+for sira in range(1, 5): # dış döngü: 4 sıra for koltuk in range(1, 7): # iç döngü: 6 koltuk print(f"{sira}-{koltuk}", end=" ") print() # alt satıra geç
